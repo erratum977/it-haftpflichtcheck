@@ -20,6 +20,7 @@ Betreiber: ENV Versicherungsmakler UG (haftungsbeschränkt), Sebastian Steinhube
 - [Cyberversicherung](https://it-haftpflichtcheck.de/it-haftpflicht-oder-cyberversicherung/): Die IT-Haftpflicht ist für Ansprüche Dritter aus deiner IT-Tätigkeit da, die Cyberversicherung vor allem für eigene Kosten nach einem Cybervorfall bei dir; bei Ansprüchen Dritter nach einem Datenvorfall überschneiden sie sich, deckungsgleich sind sie nicht
 - [Nachweis](https://it-haftpflichtcheck.de/it-haftpflicht-nachweis/): Nachweis ist der Versicherungsschein, den dir der Versicherer in Textform übermitteln muss (§ 3 Abs. 1 VVG); vor Projektstart prüfst du Summe, versicherte Tätigkeit und Geltungsbereich gegen den Vertrag
 - [Worauf achten](https://it-haftpflichtcheck.de/it-haftpflicht-worauf-achten/): Erst prüfen, ob deine Tätigkeit versichert ist, dann Summe, Selbstbehalt, Bausteine und Beitrag; von 23 ausgewerteten Leistungen regeln die sechs Tarife 8 gleich und 15 unterschiedlich
+- [Beratung finden](https://it-haftpflichtcheck.de/it-haftpflicht-beratung/): Erst die Tätigkeit am Wortlaut der Bedingungen prüfen, dann den Beitrag vergleichen; abschließen kannst du beim Versicherer, über ein Vergleichsportal oder über einen Versicherungsmakler wie ENV in Berlin, der diese Website betreibt
 
 ## Tarife
 - [andsafe](https://it-haftpflichtcheck.de/tarife/andsafe/): andsafe: IT-Haftpflicht-Leistungen mit Fundstelle, Tarifstand 05.10.2026
